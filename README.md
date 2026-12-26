@@ -118,7 +118,7 @@ Code, UX, performance, reliability, and maintainability treated as one engineeri
 
 <div align="center">
 
-[![Languages](https://skillicons.dev/icons?i=cs,ts,js,python,cpp,lua,bash,powershell&theme=dark&perline=8)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=rust,cs,ts,js,python,cpp,lua,bash,powershell&theme=dark&perline=9)](https://skillicons.dev)
 
 </div>
 
@@ -178,76 +178,72 @@ Code, UX, performance, reliability, and maintainability treated as one engineeri
 ## Featured Projects
 
 <details open>
-<summary><strong>Hercules</strong></summary>
+<summary><strong>Jarvis</strong></summary>
 
 <br/>
 
-Hercules is my main engineering project and my strongest environment for learning real software development through architecture, iteration, debugging, and product thinking.
+Jarvis is my main engineering project: a native Windows AI assistant built for voice interaction, window vision, terminal workflows, Git operations, and embedded browser routines.
 
 | Category | Details |
 |:---|:---|
-| **Stack** | C# · Application Development · Software Architecture |
-| **Stage** | Active Development |
-| **Focus** | Architecture, maintainability, product workflows, modularity, and developer experience |
-| **Performance** | Reduce unnecessary work, improve responsiveness, and keep the system easier to reason about |
-| **Reliability** | Better boundaries, clearer configuration, structured debugging, and safer feature evolution |
-| **Impact** | A long-term project for learning how complex software grows and how to keep it under control |
-| **Repository** | [github.com/k48w/Hercules](https://github.com/k48w/Hercules) |
+| **Stack** | Rust · Tauri 2 · React 19 · TypeScript |
+| **Stage** | Active Development · Release v8.0.0 |
+| **Focus** | Native desktop AI, voice, computer vision, automation, Git, and live terminal workflows |
+| **Experience** | A cinematic, accessible interface built to feel useful rather than merely decorative |
+| **Architecture** | Native Rust services behind a modern web interface |
+| **Impact** | An ambitious desktop product that brings AI, tools, and operating-system context together |
+| **Repository** | [github.com/k48w/Jarvis](https://github.com/k48w/Jarvis) |
+| **Website** | [jarvis-cinematic.vercel.app](https://jarvis-cinematic.vercel.app) |
 
 ### Project Direction
 
-Hercules is not just a repository to store code. It is a sandbox for learning how serious applications are structured and improved over time.
-
-The project helps me practice organizing code around responsibilities, improving architecture without overengineering, separating UI, logic, configuration, and integrations, debugging real issues, thinking about technical debt, and making product decisions instead of only code decisions.
+Jarvis explores what happens when an AI assistant is connected directly to the desktop. It combines a native Rust core with a polished React interface and practical tools for interacting with the Windows environment.
 
 ### Engineering Priorities
 
 | Priority | Why It Matters |
 |:---|:---|
-| **Modularity** | Keeps the project easier to evolve |
-| **Maintainability** | Reduces future debugging pain |
-| **Performance** | Makes the product feel better and more reliable |
-| **Developer Experience** | Makes the project easier to continue building |
-| **Clear Boundaries** | Prevents the codebase from turning into a mess |
-| **Product Thinking** | Connects engineering choices to real user experience |
+| **Native Integration** | Gives the assistant useful access to desktop workflows |
+| **Voice Interaction** | Makes the product faster and more natural to operate |
+| **Visual Context** | Allows the assistant to understand window and screen information |
+| **Developer Tooling** | Connects live terminal and Git workflows to AI assistance |
+| **Reliability** | Keeps complex integrations explicit and maintainable |
+| **Product Polish** | Makes technical capabilities feel coherent and usable |
 
 </details>
 
 <br/>
 
 <details>
-<summary><strong>hercules-ai</strong></summary>
+<summary><strong>Hercules</strong></summary>
 
 <br/>
 
-hercules-ai is the AI-focused side of the Hercules ecosystem, created to explore how intelligent systems can be integrated into real software products.
+Hercules is a C# software project that serves as another active engineering environment for architecture, iteration, debugging, and product workflows.
 
 | Category | Details |
 |:---|:---|
-| **Stack** | TypeScript · AI Workflows · Modern Web Tooling |
-| **Stage** | Experimental Development |
-| **Focus** | LLM workflows, intelligent automation, developer tooling, and AI product integration |
-| **Performance** | Practical execution paths, reduced unnecessary processing, and simpler system behavior |
-| **Reliability** | Structured data, explicit boundaries, safer integration patterns, and visible diagnostics |
-| **Impact** | A dedicated space for learning AI-first software engineering |
-| **Repository** | [github.com/k48w/hercules-ai](https://github.com/k48w/hercules-ai) |
+| **Stack** | C# · Python · PowerShell |
+| **Stage** | Active Development |
+| **Focus** | Application architecture, maintainability, automation, and developer experience |
+| **Architecture** | A multi-part project for studying how larger software systems evolve |
+| **Impact** | An ongoing environment for practical engineering and refactoring |
+| **Repository** | [github.com/k48w/Hercules](https://github.com/k48w/Hercules) |
 
 ### Project Direction
 
-The goal of hercules-ai is to explore AI as a real engineering component, not just as a decorative feature.
-
-The project is a place to study LLM-powered workflows, structured AI outputs, AI-assisted development, model/provider abstraction, automation patterns, observability for AI behavior, and product-ready AI features.
+Hercules provides a longer-term sandbox for testing architecture choices, improving internal structure, debugging real behavior, and turning engineering ideas into working software.
 
 ### Engineering Priorities
 
 | Priority | Why It Matters |
 |:---|:---|
-| **Structured Outputs** | Makes AI responses easier to validate and use |
-| **Provider Abstraction** | Prevents the system from being locked to one model/provider |
-| **Diagnostics** | Makes AI behavior easier to debug |
-| **Product Fit** | Ensures AI features solve real product problems |
-| **Automation** | Reduces repetitive work and improves workflows |
-| **Maintainability** | Keeps experiments from becoming unmanageable |
+| **Modularity** | Keeps responsibilities easier to understand |
+| **Maintainability** | Reduces future debugging and change cost |
+| **Automation** | Replaces repetitive operations with repeatable workflows |
+| **Developer Experience** | Makes setup and iteration easier |
+| **Clear Boundaries** | Prevents the codebase from becoming unnecessarily entangled |
+| **Product Thinking** | Connects engineering choices to user-facing behavior |
 
 </details>
 
@@ -369,9 +365,9 @@ This is not presented as professional employment. It represents my current techn
 
 ### Projects
 
-![Hercules](https://img.shields.io/badge/Hercules-Active-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=991B1B)
+![Jarvis](https://img.shields.io/badge/Jarvis-Active-111111?style=for-the-badge&logo=rust&logoColor=white&labelColor=991B1B)
 
-![hercules--ai](https://img.shields.io/badge/hercules--ai-Experimental-111111?style=for-the-badge&logo=typescript&logoColor=white&labelColor=DC2626)
+![Hercules](https://img.shields.io/badge/Hercules-Building-111111?style=for-the-badge&logo=dotnet&logoColor=white&labelColor=DC2626)
 
 </td>
 <td align="center" width="33%">
@@ -398,9 +394,9 @@ This is not presented as professional employment. It represents my current techn
 
 | Signal | Current Focus |
 |:---|:---|
-| **Main Project** | Hercules |
-| **AI Project** | hercules-ai |
-| **Primary Stack** | C# · TypeScript · JavaScript · Python |
+| **Main Project** | Jarvis |
+| **Secondary Project** | Hercules |
+| **Primary Stack** | Rust · Tauri · React · TypeScript · C# |
 | **Technical Direction** | AI systems, automation, full stack development, software architecture |
 | **Growth Strategy** | Build deeper projects, improve documentation, refine architecture, ship consistently |
 
@@ -445,9 +441,9 @@ learning:
   - frontend product polish
 
 building:
-  - Hercules
-  - hercules-ai
-  - AI-powered development workflows
+  - Jarvis — native Windows AI assistant
+  - Hercules — application engineering
+  - AI-powered desktop workflows
   - automation systems
   - better developer experiences
   - product-focused experiments
